@@ -14,3 +14,4 @@ We are hoping to do things to help get the cost down locally. This includes thin
 With much patience!
 
 ## How do I use it?
+Jump on the discord, and help us with preparing it all. We are hoping to be able to group buy it. 
