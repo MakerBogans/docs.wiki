@@ -1,0 +1,16 @@
+## What is it?
+There is a K3 Printer made by Annex, and it's pretty fast. 
+https://www.youtube.com/watch?v=LDrulFDEXtM
+Key notes:
+
+* It's fast
+* It's a 180mm^3 build plate - this is more suited to be a secondary/complementary printer
+* It uses the CroXY gantry style, where two rails, and double the amount of steppers are used.
+
+## Where do i get it?
+We are hoping to do things to help get the cost down locally. This includes things like asking manufacturers to make a bundle, and save on shipping.
+
+## How do I make it?
+With much patience!
+
+## How do I use it?
