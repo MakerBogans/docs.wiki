@@ -29,14 +29,13 @@ You will need
 
 * Circoil ribbon. We have settled on 20 Pins at the moment, which includes doubling up on the heater cables to give it enough power. https://www.digikey.com.au/en/products/detail/cicoil/310J101-20/3524317
 * (Testing this) Steel backers https://www.aliexpress.com/item/1005003015896298.html are made to make the cable be less floppy. .1mm has been tested to be okay so far, more trials needed.
-* 
 
 Here is a datasheet on the Circoil Ribbon we have been going through.
 https://www.digikey.com.au/htmldatasheets/production/1122157/0/0/2/666k101-26.html
 
 ## Where do i get it?
 
-This is still a making in progress.
+This is still a making in progress. The parts above, and the PCB board.
 
 ## How do I make it?
 We have a PCB board design: ![PCB photo](https://i.imgur.com/lIIdIvk.jpg) that we are trying out. 
@@ -49,6 +48,7 @@ You will need to find or make a mount for the PCB on the toolhead to hold it in 
 
 ## How do I use it?
 * Get circoil ribbon
+* Plan on your option to support it (we are trying a thin steel backer - something else may be better too, like a TPU backer, or a cabling sheath)
 * Solder on connectors to the PCB board
 * Do wiring from your PCB to your printer motherboard as needed
 * Do wiring with the nice short cable lengths from the toolhead.
