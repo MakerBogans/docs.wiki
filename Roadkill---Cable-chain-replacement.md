@@ -37,7 +37,7 @@ This is still a making in progress.
 
 ## How do I make it?
 We have a PCB board design: ![PCB photo](https://i.imgur.com/lIIdIvk.jpg) that we are trying out. 
-![Credits to Emilien!](https://imgur.com/a/DM4hkDl)
+![Credits to Emilien!](https://i.imgur.com/An8ao3X.jpg)
 
 #roadkill on the discord has far more information than this one.
 
