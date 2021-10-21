@@ -8,7 +8,10 @@ For an umbilical, the pain can be in the reduced amount of Z height you have ava
 
 Roadkill is a replacement to the existing methods where a ribbon cable is used, with a breakout board on both ends to allow you to wire up your printer. There are less total parts involved, with a lighter total weight. If a wire does burn out, replacing it will be quick and easy.
 
-![In progress test](https://imgur.com/WHn5M4x)
+In progress test videos:
+https://imgur.com/WHn5M4x
+https://imgur.com/G4SfyLE
+
 
 Here is a quote from Eddie, who sums it up better than me:
 Roadkill is a toolhead board to use with ribbon/fpc cables for cable runs in 3d printers. These can be drop in replacement wiring into your chains, or can potentially hold it's shape and flex like a chain. The idea is to see if this can become a proper alternative to chain runs (avoiding the bulkiness of chains) and umbilicals (which eat-up a lot of height). They can also be easily separated into 4-5 conductor width sizes to easily drop into your chains as well. And, if toolboards were made with ribbon cables, the use of IDC connectors which are lower profile than microfit connectors is an added bonus.
