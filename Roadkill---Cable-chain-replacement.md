@@ -27,8 +27,9 @@ You will need
 
 * Circoil ribbon. We have settled on 20 Pins at the moment, which includes doubling up on the heater cables to give it enough power. https://www.digikey.com.au/en/products/detail/cicoil/310J101-20/3524317
 * (Testing this) Steel backers https://www.aliexpress.com/item/1005003015896298.html are made to make the cable be less floppy. .1mm has been tested to be okay so far, more trials needed.
+* 
 
-Here is a datasheet on the circoil Ribbon we have been going through.
+Here is a datasheet on the Circoil Ribbon we have been going through.
 https://www.digikey.com.au/htmldatasheets/production/1122157/0/0/2/666k101-26.html
 
 ## Where do i get it?
@@ -39,7 +40,7 @@ This is still a making in progress.
 We have a PCB board design: ![PCB photo](https://i.imgur.com/lIIdIvk.jpg) that we are trying out. 
 ![Credits to Emilien!](https://i.imgur.com/An8ao3X.jpg)
 
-#roadkill on the discord has far more information than this one.
+#roadkill on the discord has far more information than this one, we have been making some small batches for those interested.
 
 
 You will need to find or make a mount for the PCB on the toolhead to hold it in place. This is in progress! Most development is being tested with a Frankensherpa or Mantis one, but it will be an easy one to make.
