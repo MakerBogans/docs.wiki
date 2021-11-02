@@ -15,10 +15,10 @@ _Yes, there will be plenty of dodgy white powder jokes._
 ## How to mix it:
 ### Easy mix:
 1% of powder by weight of overall mix (1g for 100ml of liquid for example)
-(for sprayer, by killcode; lower % of PVP-VA to allow better release) - 50ml water, 50ml IPA, 1g of PVP-VA virgin powder
+(for sprayer, by killcode; lower % of PVP-VA to allow better release) - 50ml water, 50ml IPA/Metho, 1g of PVP-VA virgin powder
 ### Untested high temperature mix
-70% PVP, 30% PVOH, 1:1 ratio of water to IPA (mixed to desired consistency)
-(sprayer mix by eddie) - 2.5g PVP, 0.4g PVOH, 25ml water, 25ml IPA 
+70% PVP, 30% PVOH, 1:1 ratio of water to IPA/Metho (mixed to desired consistency)
+(sprayer mix by eddie) - 2.5g PVP, 0.4g PVOH, 25ml water, 25ml IPA/Metho
 
 ## How to use it:
 Mix with water, or a water/alcohol mix in 2-5% by weight. Spray on plate. Redistribute on plate with standard IPA wipe after you lift prints. Mostly invisible on prints, but washes off with water. Group buy is an envelope with a coin bag stuffed with the raw powder. This is basically Dimafix and other commercial adhesives but the raw powder is enough for something like 20 dimafix pens or more (which they sell for $40 a throw). 
