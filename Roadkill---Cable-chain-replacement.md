@@ -44,7 +44,7 @@ We have a PCB board design: ![PCB photo](https://i.imgur.com/lIIdIvk.jpg) that w
 You will need to find or make a mount for the PCB on the toolhead to hold it in place. This is in progress! Most development is being tested with a Frankensherpa or Mantis one, but it will be an easy one to make.
 
 ## How do I use it?
-* Get circoil ribbon
+* Get the temp-flex molex aka long string of wires in a flat wire.
 * Plan on your option to support it (we are trying a thin steel backer - something else may be better too, like a TPU backer, or a cabling sheath)
 * Solder on connectors to the PCB board
 * Do wiring from your PCB to your printer motherboard as needed
