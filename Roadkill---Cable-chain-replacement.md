@@ -27,7 +27,7 @@ Currently, mounts and methods to run the ribbon cable is still in development; h
 
 You will need 
 
-* Circoil has been retired for this better wiring, "Molex Temp-Flex". https://au.mouser.com/ProductDetail/Molex/100057-0101?qs=sGAEpiMZZMv0NwlthflBi6Lz9M0p4j4GmdajX8DGu70%3D . It is slightly stiffer, which means it needs no more reinforcement. We want the 26AWG Varient, linked.
+* Circoil has been retired for this better wiring, "Molex Temp-Flex". https://au.mouser.com/ProductDetail/Molex/100057-0101?qs=sGAEpiMZZMv0NwlthflBi6Lz9M0p4j4GmdajX8DGu70%3D . It is slightly stiffer, which means it needs no more reinforcement. We want the 26AWG Varient, linked. That's priced in Feet, we recommend you get 3 Units or one around a Metre's worth. You will need at least 550mm, more for bigger builds so it's better to get too much and cut it down.
 * Sleeving for it. You will want 15mm (or 16mm if 15 is out of stock) in 1 Meter. https://www.aliexpress.com/item/1005001886110701.html
 
 ## Where do i get it?
