@@ -45,7 +45,7 @@ You will need to find or make a mount for the PCB on the toolhead to hold it in 
 
 ## How do I use it?
 * Get the temp-flex molex aka long string of wires in a flat wire.
-* Plan on your option to support it (we are trying a thin steel backer - something else may be better too, like a TPU backer, or a cabling sheath)
+* Put the sheath on
 * Solder on connectors to the PCB board
 * Do wiring from your PCB to your printer motherboard as needed
 * Do wiring with the nice short cable lengths from the toolhead.
