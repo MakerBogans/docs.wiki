@@ -27,11 +27,8 @@ Currently, mounts and methods to run the ribbon cable is still in development; h
 
 You will need 
 
-* Circoil ribbon. We have settled on 20 Pins at the moment, which includes doubling up on the heater cables to give it enough power. https://www.digikey.com.au/en/products/detail/cicoil/310J101-20/3524317
-* (Testing this) Steel backers https://www.aliexpress.com/item/1005003015896298.html are made to make the cable be less floppy. .1mm has been tested to be okay so far, more trials needed.
-
-Here is a datasheet on the Circoil Ribbon we have been going through.
-https://www.digikey.com.au/htmldatasheets/production/1122157/0/0/2/666k101-26.html
+* Circoil has been retired for this better wiring, "Molex Temp-Flex". https://au.mouser.com/ProductDetail/Molex/100057-0101?qs=sGAEpiMZZMv0NwlthflBi6Lz9M0p4j4GmdajX8DGu70%3D . It is slightly stiffer, which means it needs no more reinforcement. We want the 26AWG Varient, linked.
+* Sleeving for it. You will want 15mm (or 16mm if 15 is out of stock) in 1 Meter. https://www.aliexpress.com/item/1005001886110701.html
 
 ## Where do i get it?
 
