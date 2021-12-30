@@ -49,10 +49,10 @@ You can always comment out the relevant settings and switched to stealthchop lat
 
 We are going to insert four config lines into the TMC config
 
-1. `driver_TBL`: 
-2. `driver_TOFF`: 4
-3. `driver_HSTRT`: Hysterisis start
-3. `driver_HEND`: 7
+1. `driver_TBL`: Blanking Time
+2. `driver_TOFF`: Time to Slow Decay 
+3. `driver_HSTRT`: Hysteresis start
+3. `driver_HEND`: Hysteresis end
 
 In a nutshell we are going to alter the timing of chopper cycles and the configuration of the chopper's hysteresis values.
 
