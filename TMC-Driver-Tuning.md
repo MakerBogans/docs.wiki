@@ -63,7 +63,7 @@ For a full explanation of these settings, see the SpreadCycle Settings section o
 We are going to use the Chopper Parameters sheet in TMC's calculations sheet. It's the second sheet.
 The first thing we do is plug appropriate values into the yellow cells in the sheet. 
 
-1. fCLK: When you configured klipper you set the clock frequency there, it's probably 12MHz.
+1. fCLK: This is probably 12MHz, which is the TMC2209 default. It's not the clock of the board.
 2. VM[V]: Put your power supply voltage here, e.g. 24.
 2. TBL: Put 1 here, this seems to be a good value for all our steppers.
 3. L[H]: The inductance from our motor data sheet. If it is 1.6mH then put in 0.0016
