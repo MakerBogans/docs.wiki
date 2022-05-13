@@ -10,6 +10,9 @@ PVP/VA co-polymer powder, it's the active ingredient in hair spray. Typically yo
 - PVP-VA from trulux: https://www.trulux.com.au/product/vp-va-copolymer
 - PVP from glass vials: https://www.glassvials.com.au/binders-fillers/704-polyvinylpyrrolidone-k30-pvp-1kg.html
 
+TL:DR;
+"Normal Goop" Just needs a tiny amount of PVP-VA. "Super Goop" Needs PVP and PVOH.
+
 _Yes, there will be plenty of dodgy white powder jokes._
 
 ## How to mix it:
