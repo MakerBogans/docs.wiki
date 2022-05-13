@@ -13,10 +13,11 @@ PVP/VA co-polymer powder, it's the active ingredient in hair spray. Typically yo
 _Yes, there will be plenty of dodgy white powder jokes._
 
 ## How to mix it:
-### Easy mix:
+### Easy mix ("Normal Goop"):
 1% of powder by weight of overall mix (1g for 100ml of liquid for example)
 (for sprayer, by killcode; lower % of PVP-VA to allow better release) - 50ml water, 50ml IPA/Metho, 1g of PVP-VA virgin powder
-### Untested high temperature mix
+
+### Untested high temperature mix ("Super Goop", much harder to mix)
 70% PVP, 30% PVOH, 1:1 ratio of water to IPA/Metho (mixed to desired consistency)
 (sprayer mix by eddie) - 2.5g PVP, 0.4g PVOH, 25ml water, 25ml IPA/Metho
 
