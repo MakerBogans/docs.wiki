@@ -31,6 +31,10 @@ Mix with water, or a water/alcohol mix in 2-5% by weight. Spray on plate. Redist
 Please see #flea-market on the discord.
 
 ## What's a good thing to put it in?
-A small spray bottle is good. Also a marker pen as a more direct and light way to apply it. A typical example of a small spray bottle is the kind you get with glasses to clean them. 
+A marker pen is the recommended method for application, as it is easy to fill, and spreads evenly across your print bed.
+
+![image_0059271f-0df5-481f-9d3e-bf7c4fe0b9b4](https://github.com/MakerBogans/docs/assets/665754/e25c4c79-4817-4ef1-a12b-af74ae0dbed5)
+
+Alternatively, a small spray bottle, like the kind you get with glasses to clean them, works too.
 
 ![Spray bottle](https://www.diffusional.com.au/assets/full/SB-G-MB-50-BL.jpg?20200711030705)
