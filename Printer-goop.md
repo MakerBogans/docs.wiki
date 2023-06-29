@@ -31,7 +31,7 @@ Mix with water, or a water/alcohol mix in 2-5% by weight. Spray on plate. Redist
 Please see #flea-market on the discord.
 
 ## What's a good thing to put it in?
-A marker pen is the recommended method for application, as it is easy to fill, and spreads evenly across your print bed.
+A marker pen is the recommended method for application, as it is easy to fill, and spreads evenly across your print bed. Can be found at most art stores, or online.
 
 ![image_0059271f-0df5-481f-9d3e-bf7c4fe0b9b4](https://github.com/MakerBogans/docs/assets/665754/e25c4c79-4817-4ef1-a12b-af74ae0dbed5)
 
