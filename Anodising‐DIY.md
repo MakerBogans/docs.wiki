@@ -35,6 +35,8 @@ Anodising tank - as above along with cathodes (-) and busbar from which to hang 
 It's best to drill your anode busbar so that you can clamp your part hangers for good electrical contact with a set screw, I have a plethora of alligator clip leads so I just clip directly to the part hanger.
 Agitation is another thing that can be considered to get a more even oxide growth but I so far have not messed with that.
 
+**UPDATE:** anodising tank temperatures above about 21-22c have a negative impact on the oxide development, I had multiple runs that failed to hold dye during the sealing phase that I traced back to too high an anodising temp (haven't determined how low is too low). I have since been using frozen water bottles placed in the tank to keep the temperature from rising too much to good effect.
+
 Dye tank - I have a polypropylene container from the bunnings storage section for this, I add to it a DIY immersion heater made from a block of aluminium with a couple 40w hotend heaters and a thermistor with a cheapo DIN temperature relay. 
 Dyeing can be done at room temperature for most of the colours based on what I've read but works better/faster at the 60c most are speced at. (You can vary the dye concentration from manufactures recommendation to get stronger or lighter colours, you can mix colours too, or one colour on top of another to get a mix)
 
